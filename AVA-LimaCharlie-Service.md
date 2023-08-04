@@ -8,6 +8,18 @@ The main function we offer in the current versions are:
 * Asset Management
 * Alert Management
 
+# Benefits
+
+The main benefits of our platform are:
+* incident response management
+* alert volume management
+* asset management
+* user SOC management
+* simple reporting
+
+We have many more features planned in the next release!
+
+
 # Getting started
 
 Before you can subscribe to this service you have to request a free 30 day trial.
@@ -43,14 +55,19 @@ This is currently a **beta** with version 1.0.5.
 
 # Support
 
-If you need any support please create an issue in our [Github respository]( https://github.com/priamai/ava/issues)
+If you need any support please create an issue in our [Github respository]( https://github.com/priamai/ava/issues).
+
+Example of issues can be:
+* Performance issues
+* Bug 
+* Feature requests
 
 You can reach us on twitter too: https://twitter.com/priamai
 
 
 # Manual
 
-Please find the manual instructions: 
+Please find the manual instructions [here.](https://github.com/priamai/ava/wiki/AVA-Manual) 
 
 # Company
 Please visit our website: https://www.priam.ai/
