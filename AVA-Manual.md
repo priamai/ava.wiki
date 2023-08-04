@@ -9,3 +9,7 @@ After the first login you will be presented with the dashboard screen.
 ![image](https://github.com/priamai/ava/assets/57333254/599b7a5c-ef0b-4309-9b91-2ab859c6c91b)
 
 
+From the left menu you should then:
+* Manage your organizations
+* Manage your users
+* Manage your teams
