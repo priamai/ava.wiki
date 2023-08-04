@@ -16,7 +16,7 @@ Please fill this [form](https://airtable.com/appwqjnN5WA7PkVmK/shrbdutLNH4z48k0q
 
 We review every single request at this stage so make sure you are accurate in your submission.
 
-Once the instance is deployed you will receive a confirmation email from no-reply@info.priam.ai with your credentials.
+Once the instance is deployed you will receive a confirmation email from _no-reply@info.priam.ai_ with your credentials.
 
 Make sure you check your spam folder.
 
@@ -43,7 +43,8 @@ This is currently a **beta** with version 1.0.5.
 
 # Support
 
-If you need any support please create an issue in our Github repository: https://github.com/priamai/ava/issues
+If you need any support please create an issue in our [Github respository]( https://github.com/priamai/ava/issues)
+
 You can reach us on twitter too: https://twitter.com/priamai
 
 
