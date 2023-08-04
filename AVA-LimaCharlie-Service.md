@@ -44,6 +44,8 @@ Your Lima Charlie data will be retained for at least 30 days since LimaCharlie r
 
 The free version will last for 30 days, after that your instance will be deleted.
 
+**If you subscribe to the service without approval nothing will happen.**
+
 You can migrate to a paid plan after the free trial which will keep all your data.
 
 We will provide a tailored quote based on the amount of alert volume we have experienced during the free trial.
