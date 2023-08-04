@@ -26,6 +26,8 @@ Before you can subscribe to this service you have to request a free 30 day trial
 
 Please fill this [form](https://airtable.com/appwqjnN5WA7PkVmK/shrbdutLNH4z48k0q).
 
+**If you subscribe to the service before the environment is ready nothing will happen.**
+
 We review every single request at this stage so make sure you are accurate in your submission.
 
 Once the instance is deployed you will receive a confirmation email from _no-reply@info.priam.ai_ with your credentials.
@@ -43,8 +45,6 @@ Your Lima Charlie data will be retained for at least 30 days since LimaCharlie r
 # Paid vs Free
 
 The free version will last for 30 days, after that your instance will be deleted.
-
-**If you subscribe to the service without approval nothing will happen.**
 
 You can migrate to a paid plan after the free trial which will keep all your data.
 
