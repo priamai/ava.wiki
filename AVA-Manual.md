@@ -11,5 +11,5 @@ After the first login you will be presented with the dashboard screen.
 
 From the left menu you should then:
 * Manage your organizations
-* Manage your users
+* [Manage your users](https://github.com/priamai/ava/wiki/User-Management)
 * Manage your teams
