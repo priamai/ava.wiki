@@ -1,5 +1,5 @@
 # AVA for LimaCharlie
-AVA is an incident response specifically designed for the LimaCharlie EDR ecosystem.
+AVA is an incident response specifically designed for the LimaCharlie's SecOps Cloud Platform.
 
 The services create an output stream from your subscribed organizations that forward your detection events to a private deployment in our cloud environment.
 
@@ -39,7 +39,7 @@ Make sure you check your spam folder.
 
 All your case and asset data is retained for one year.
 
-Your Lima Charlie data will be retained for at least 30 days since LimaCharlie retain the original data anyway.
+Your LimaCharlie data will also be retained for one year.
 
 
 # Paid vs Free
